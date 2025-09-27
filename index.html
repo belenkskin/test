@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estado del Tiempo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-logo">WeatherApp</h1>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#clima">Clima</a></li>
+                <li><a href="#pronostico">Pronóstico</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section id="inicio" class="hero">
+            <h2>Bienvenido al Estado del Tiempo</h2>
+            <p>Consulta el clima actual de tu ciudad</p>
+        </section>
+
+        <section id="clima" class="weather-section">
+            <div class="weather-container">
+                <h3>Clima Actual</h3>
+                <div class="search-box">
+                    <input type="text" id="cityInput" placeholder="Ingresa tu ciudad">
+                    <button onclick="getWeather()">Buscar</button>
+                </div>
+                <div id="weatherResult" class="weather-result">
+                    <div class="weather-info">
+                        <h4 id="cityName">Madrid</h4>
+                        <div class="temp-display">
+                            <span id="temperature">22°C</span>
+                            <i id="weatherIcon" class="fas fa-sun"></i>
+                        </div>
+                        <p id="description">Soleado</p>
+                        <div class="weather-details">
+                            <span>Humedad: <span id="humidity">65%</span></span>
+                            <span>Viento: <span id="windSpeed">15 km/h</span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pronostico" class="forecast-section">
+            <h3>Pronóstico de 5 días</h3>
+            <div class="forecast-container">
+                <div class="forecast-day">
+                    <p>Lun</p>
+                    <i class="fas fa-sun"></i>
+                    <span>25°C</span>
+                </div>
+                <div class="forecast-day">
+                    <p>Mar</p>
+                    <i class="fas fa-cloud"></i>
+                    <span>20°C</span>
+                </div>
+                <div class="forecast-day">
+                    <p>Mié</p>
+                    <i class="fas fa-cloud-rain"></i>
+                    <span>18°C</span>
+                </div>
+                <div class="forecast-day">
+                    <p>Jue</p>
+                    <i class="fas fa-sun"></i>
+                    <span>24°C</span>
+                </div>
+                <div class="forecast-day">
+                    <p>Vie</p>
+                    <i class="fas fa-cloud-sun"></i>
+                    <span>22°C</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>WeatherApp</h4>
+                <p>Tu aplicación de confianza para el clima</p>
+            </div>
+            <div class="footer-section">
+                <h4>Síguenos</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 WeatherApp. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
